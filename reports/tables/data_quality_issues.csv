@@ -1,0 +1,586 @@
+issue_id,check_name,ticker,date,issue,detail
+1,prices.splits,AAPL,2020-08-31,split_adjusted_ok,"split 4:1, close ratio 1.034"
+2,prices.splits,NVDA,2021-07-20,split_adjusted_ok,"split 4:1, close ratio 0.991"
+3,prices.splits,NVDA,2024-06-10,split_adjusted_ok,"split 10:1, close ratio 1.007"
+4,prices.splits,GOOGL,2022-07-18,split_adjusted_ok,"split 20:1, close ratio 0.975"
+5,prices.splits,AMZN,2022-06-06,split_adjusted_ok,"split 20:1, close ratio 1.020"
+6,prices.splits,WMT,2024-02-26,split_adjusted_ok,"split 3:1, close ratio 1.018"
+7,prices.splits,TSLA,2020-08-31,split_adjusted_ok,"split 5:1, close ratio 1.126"
+8,prices.splits,TSLA,2022-08-25,split_adjusted_ok,"split 3:1, close ratio 0.997"
+9,prices.outliers,JNJ,2019-07-12,return_outlier,idiosyncratic_check; return=-4.15%; z=5.7; S&P500 same day=0.46%
+10,prices.outliers,KO,2019-07-23,return_outlier,idiosyncratic_check; return=6.07%; z=8.4; S&P500 same day=0.68%
+11,prices.outliers,TSLA,2019-07-25,return_outlier,idiosyncratic_check; return=-13.61%; z=5.4; S&P500 same day=-0.53%
+12,prices.outliers,GOOGL,2019-07-26,return_outlier,idiosyncratic_check; return=9.62%; z=8.7; S&P500 same day=0.74%
+13,prices.outliers,MA,2019-08-05,return_outlier,idiosyncratic_check; return=-4.68%; z=6.5; S&P500 same day=-2.98%
+14,prices.outliers,V,2019-08-05,return_outlier,idiosyncratic_check; return=-4.82%; z=6.0; S&P500 same day=-2.98%
+15,prices.outliers,^GSPC,2019-08-05,return_outlier,index_extreme_day; return=-2.98%; z=5.5; S&P500 same day=-2.98%
+16,prices.outliers,^GSPC,2019-08-14,return_outlier,index_extreme_day; return=-2.93%; z=5.1; S&P500 same day=-2.93%
+17,prices.outliers,WMT,2019-08-15,return_outlier,idiosyncratic_check; return=6.11%; z=7.5; S&P500 same day=0.25%
+18,prices.outliers,JNJ,2019-10-18,return_outlier,idiosyncratic_check; return=-6.22%; z=8.0; S&P500 same day=-0.39%
+19,prices.outliers,MA,2019-10-22,return_outlier,idiosyncratic_check; return=-4.75%; z=5.1; S&P500 same day=-0.36%
+20,prices.outliers,TSLA,2019-10-24,return_outlier,idiosyncratic_check; return=17.67%; z=7.2; S&P500 same day=0.19%
+21,prices.outliers,MS,2020-01-16,return_outlier,idiosyncratic_check; return=6.61%; z=5.3; S&P500 same day=0.84%
+22,prices.outliers,AMZN,2020-01-31,return_outlier,idiosyncratic_check; return=7.38%; z=6.6; S&P500 same day=-1.77%
+23,prices.outliers,TSLA,2020-02-03,return_outlier,idiosyncratic_check; return=19.89%; z=8.9; S&P500 same day=0.73%
+24,prices.outliers,TSLA,2020-02-04,return_outlier,idiosyncratic_check; return=13.73%; z=5.9; S&P500 same day=1.50%
+25,prices.outliers,TSLA,2020-02-05,return_outlier,idiosyncratic_check; return=-17.18%; z=7.7; S&P500 same day=1.13%
+26,prices.outliers,URTH,2020-02-24,return_outlier,market_wide_event; return=-3.47%; z=6.0; S&P500 same day=-3.35%
+27,prices.outliers,V,2020-02-24,return_outlier,market_wide_event; return=-4.80%; z=5.1; S&P500 same day=-3.35%
+28,prices.outliers,^GSPC,2020-02-24,return_outlier,index_extreme_day; return=-3.35%; z=5.8; S&P500 same day=-3.35%
+29,prices.outliers,MA,2020-02-25,return_outlier,market_wide_event; return=-6.71%; z=7.1; S&P500 same day=-3.03%
+30,prices.outliers,V,2020-02-25,return_outlier,market_wide_event; return=-5.23%; z=5.5; S&P500 same day=-3.03%
+31,prices.outliers,^GSPC,2020-02-25,return_outlier,index_extreme_day; return=-3.03%; z=5.2; S&P500 same day=-3.03%
+32,prices.outliers,AAPL,2020-02-27,return_outlier,market_wide_event; return=-6.54%; z=5.1; S&P500 same day=-4.42%
+33,prices.outliers,BLK,2020-02-27,return_outlier,market_wide_event; return=-6.42%; z=5.6; S&P500 same day=-4.42%
+34,prices.outliers,GOOGL,2020-02-27,return_outlier,market_wide_event; return=-5.43%; z=5.5; S&P500 same day=-4.42%
+35,prices.outliers,KO,2020-02-27,return_outlier,market_wide_event; return=-4.64%; z=6.3; S&P500 same day=-4.42%
+36,prices.outliers,MSFT,2020-02-27,return_outlier,market_wide_event; return=-7.05%; z=6.6; S&P500 same day=-4.42%
+37,prices.outliers,PEP,2020-02-27,return_outlier,market_wide_event; return=-3.95%; z=5.8; S&P500 same day=-4.42%
+38,prices.outliers,TSLA,2020-02-27,return_outlier,market_wide_event; return=-12.81%; z=5.5; S&P500 same day=-4.42%
+39,prices.outliers,URTH,2020-02-27,return_outlier,market_wide_event; return=-3.74%; z=6.3; S&P500 same day=-4.42%
+40,prices.outliers,^GSPC,2020-02-27,return_outlier,index_extreme_day; return=-4.42%; z=7.4; S&P500 same day=-4.42%
+41,prices.outliers,^NDX,2020-02-27,return_outlier,index_extreme_day; return=-4.93%; z=5.8; S&P500 same day=-4.42%
+42,prices.outliers,AAPL,2020-03-02,return_outlier,market_wide_event; return=9.31%; z=6.9; S&P500 same day=4.60%
+43,prices.outliers,JNJ,2020-03-02,return_outlier,market_wide_event; return=4.12%; z=5.4; S&P500 same day=4.60%
+44,prices.outliers,KO,2020-03-02,return_outlier,market_wide_event; return=4.54%; z=5.9; S&P500 same day=4.60%
+45,prices.outliers,MA,2020-03-02,return_outlier,market_wide_event; return=5.68%; z=5.4; S&P500 same day=4.60%
+46,prices.outliers,MSFT,2020-03-02,return_outlier,market_wide_event; return=6.65%; z=5.8; S&P500 same day=4.60%
+47,prices.outliers,PEP,2020-03-02,return_outlier,market_wide_event; return=4.20%; z=6.0; S&P500 same day=4.60%
+48,prices.outliers,URTH,2020-03-02,return_outlier,market_wide_event; return=3.97%; z=6.3; S&P500 same day=4.60%
+49,prices.outliers,V,2020-03-02,return_outlier,market_wide_event; return=5.82%; z=5.7; S&P500 same day=4.60%
+50,prices.outliers,WMT,2020-03-02,return_outlier,market_wide_event; return=7.62%; z=10.4; S&P500 same day=4.60%
+51,prices.outliers,^GSPC,2020-03-02,return_outlier,index_extreme_day; return=4.60%; z=7.4; S&P500 same day=4.60%
+52,prices.outliers,^NDX,2020-03-02,return_outlier,index_extreme_day; return=4.92%; z=5.5; S&P500 same day=4.60%
+53,prices.outliers,MA,2020-03-03,return_outlier,idiosyncratic_check; return=-4.81%; z=5.0; S&P500 same day=-2.81%
+54,prices.outliers,JNJ,2020-03-04,return_outlier,market_wide_event; return=5.82%; z=7.6; S&P500 same day=4.22%
+55,prices.outliers,KO,2020-03-04,return_outlier,market_wide_event; return=5.10%; z=6.5; S&P500 same day=4.22%
+56,prices.outliers,LLY,2020-03-04,return_outlier,market_wide_event; return=7.73%; z=6.9; S&P500 same day=4.22%
+57,prices.outliers,PEP,2020-03-04,return_outlier,market_wide_event; return=5.02%; z=6.9; S&P500 same day=4.22%
+58,prices.outliers,URTH,2020-03-04,return_outlier,market_wide_event; return=3.81%; z=5.9; S&P500 same day=4.22%
+59,prices.outliers,^GSPC,2020-03-04,return_outlier,index_extreme_day; return=4.22%; z=6.8; S&P500 same day=4.22%
+60,prices.outliers,JPM,2020-03-05,return_outlier,market_wide_event; return=-4.91%; z=5.2; S&P500 same day=-3.39%
+61,prices.outliers,URTH,2020-03-05,return_outlier,market_wide_event; return=-3.03%; z=5.0; S&P500 same day=-3.39%
+62,prices.outliers,^GSPC,2020-03-05,return_outlier,index_extreme_day; return=-3.39%; z=5.7; S&P500 same day=-3.39%
+63,prices.outliers,JPM,2020-03-06,return_outlier,idiosyncratic_check; return=-5.17%; z=5.5; S&P500 same day=-1.71%
+64,prices.outliers,AAPL,2020-03-09,return_outlier,market_wide_event; return=-7.91%; z=6.0; S&P500 same day=-7.60%
+65,prices.outliers,BLK,2020-03-09,return_outlier,market_wide_event; return=-6.97%; z=6.0; S&P500 same day=-7.60%
+66,prices.outliers,GOOGL,2020-03-09,return_outlier,market_wide_event; return=-6.17%; z=5.9; S&P500 same day=-7.60%
+67,prices.outliers,GS,2020-03-09,return_outlier,market_wide_event; return=-10.39%; z=7.7; S&P500 same day=-7.60%
+68,prices.outliers,JNJ,2020-03-09,return_outlier,market_wide_event; return=-3.94%; z=5.3; S&P500 same day=-7.60%
+69,prices.outliers,JPM,2020-03-09,return_outlier,market_wide_event; return=-13.55%; z=14.1; S&P500 same day=-7.60%
+70,prices.outliers,KO,2020-03-09,return_outlier,market_wide_event; return=-6.15%; z=8.0; S&P500 same day=-7.60%
+71,prices.outliers,MA,2020-03-09,return_outlier,market_wide_event; return=-8.71%; z=8.8; S&P500 same day=-7.60%
+72,prices.outliers,MS,2020-03-09,return_outlier,market_wide_event; return=-10.37%; z=8.3; S&P500 same day=-7.60%
+73,prices.outliers,MSFT,2020-03-09,return_outlier,market_wide_event; return=-6.78%; z=6.0; S&P500 same day=-7.60%
+74,prices.outliers,PEP,2020-03-09,return_outlier,market_wide_event; return=-5.17%; z=7.2; S&P500 same day=-7.60%
+75,prices.outliers,TSLA,2020-03-09,return_outlier,market_wide_event; return=-13.57%; z=5.7; S&P500 same day=-7.60%
+76,prices.outliers,URTH,2020-03-09,return_outlier,market_wide_event; return=-8.28%; z=13.2; S&P500 same day=-7.60%
+77,prices.outliers,V,2020-03-09,return_outlier,market_wide_event; return=-7.18%; z=7.1; S&P500 same day=-7.60%
+78,prices.outliers,^GSPC,2020-03-09,return_outlier,index_extreme_day; return=-7.60%; z=12.4; S&P500 same day=-7.60%
+79,prices.outliers,^NDX,2020-03-09,return_outlier,index_extreme_day; return=-6.83%; z=7.8; S&P500 same day=-7.60%
+80,prices.outliers,AAPL,2020-03-10,return_outlier,market_wide_event; return=7.20%; z=5.2; S&P500 same day=4.94%
+81,prices.outliers,BLK,2020-03-10,return_outlier,market_wide_event; return=9.54%; z=7.8; S&P500 same day=4.94%
+82,prices.outliers,JPM,2020-03-10,return_outlier,market_wide_event; return=7.77%; z=7.8; S&P500 same day=4.94%
+83,prices.outliers,MA,2020-03-10,return_outlier,market_wide_event; return=7.08%; z=6.7; S&P500 same day=4.94%
+84,prices.outliers,MSFT,2020-03-10,return_outlier,market_wide_event; return=6.84%; z=5.8; S&P500 same day=4.94%
+85,prices.outliers,URTH,2020-03-10,return_outlier,market_wide_event; return=4.50%; z=6.9; S&P500 same day=4.94%
+86,prices.outliers,V,2020-03-10,return_outlier,market_wide_event; return=6.70%; z=6.3; S&P500 same day=4.94%
+87,prices.outliers,^GSPC,2020-03-10,return_outlier,index_extreme_day; return=4.94%; z=7.8; S&P500 same day=4.94%
+88,prices.outliers,^NDX,2020-03-10,return_outlier,index_extreme_day; return=5.34%; z=5.8; S&P500 same day=4.94%
+89,prices.outliers,BLK,2020-03-11,return_outlier,market_wide_event; return=-6.11%; z=5.2; S&P500 same day=-4.89%
+90,prices.outliers,GS,2020-03-11,return_outlier,market_wide_event; return=-6.76%; z=5.0; S&P500 same day=-4.89%
+91,prices.outliers,JNJ,2020-03-11,return_outlier,market_wide_event; return=-6.95%; z=9.2; S&P500 same day=-4.89%
+92,prices.outliers,MS,2020-03-11,return_outlier,market_wide_event; return=-6.66%; z=5.3; S&P500 same day=-4.89%
+93,prices.outliers,URTH,2020-03-11,return_outlier,market_wide_event; return=-4.98%; z=8.0; S&P500 same day=-4.89%
+94,prices.outliers,V,2020-03-11,return_outlier,market_wide_event; return=-5.28%; z=5.2; S&P500 same day=-4.89%
+95,prices.outliers,WMT,2020-03-11,return_outlier,market_wide_event; return=-4.47%; z=6.1; S&P500 same day=-4.89%
+96,prices.outliers,^GSPC,2020-03-11,return_outlier,index_extreme_day; return=-4.89%; z=7.9; S&P500 same day=-4.89%
+97,prices.outliers,^NDX,2020-03-11,return_outlier,index_extreme_day; return=-4.37%; z=5.0; S&P500 same day=-4.89%
+98,prices.outliers,AAPL,2020-03-12,return_outlier,market_wide_event; return=-9.88%; z=7.4; S&P500 same day=-9.51%
+99,prices.outliers,AMZN,2020-03-12,return_outlier,market_wide_event; return=-7.92%; z=7.1; S&P500 same day=-9.51%
+100,prices.outliers,BLK,2020-03-12,return_outlier,market_wide_event; return=-10.38%; z=8.8; S&P500 same day=-9.51%
+101,prices.outliers,GOOGL,2020-03-12,return_outlier,market_wide_event; return=-8.20%; z=7.6; S&P500 same day=-9.51%
+102,prices.outliers,GS,2020-03-12,return_outlier,market_wide_event; return=-12.34%; z=9.1; S&P500 same day=-9.51%
+103,prices.outliers,JNJ,2020-03-12,return_outlier,market_wide_event; return=-4.85%; z=6.5; S&P500 same day=-9.51%
+104,prices.outliers,JPM,2020-03-12,return_outlier,market_wide_event; return=-8.24%; z=8.5; S&P500 same day=-9.51%
+105,prices.outliers,KO,2020-03-12,return_outlier,market_wide_event; return=-9.67%; z=12.4; S&P500 same day=-9.51%
+106,prices.outliers,LLY,2020-03-12,return_outlier,market_wide_event; return=-10.00%; z=9.1; S&P500 same day=-9.51%
+107,prices.outliers,MA,2020-03-12,return_outlier,market_wide_event; return=-10.48%; z=10.4; S&P500 same day=-9.51%
+108,prices.outliers,META,2020-03-12,return_outlier,market_wide_event; return=-9.26%; z=6.5; S&P500 same day=-9.51%
+109,prices.outliers,MS,2020-03-12,return_outlier,market_wide_event; return=-15.08%; z=11.8; S&P500 same day=-9.51%
+110,prices.outliers,MSFT,2020-03-12,return_outlier,market_wide_event; return=-9.48%; z=8.1; S&P500 same day=-9.51%
+111,prices.outliers,NVDA,2020-03-12,return_outlier,market_wide_event; return=-12.24%; z=6.4; S&P500 same day=-9.51%
+112,prices.outliers,PEP,2020-03-12,return_outlier,market_wide_event; return=-11.11%; z=14.9; S&P500 same day=-9.51%
+113,prices.outliers,URTH,2020-03-12,return_outlier,market_wide_event; return=-10.43%; z=16.3; S&P500 same day=-9.51%
+114,prices.outliers,V,2020-03-12,return_outlier,market_wide_event; return=-7.44%; z=7.2; S&P500 same day=-9.51%
+115,prices.outliers,WMT,2020-03-12,return_outlier,market_wide_event; return=-9.07%; z=12.3; S&P500 same day=-9.51%
+116,prices.outliers,^GSPC,2020-03-12,return_outlier,index_extreme_day; return=-9.51%; z=15.2; S&P500 same day=-9.51%
+117,prices.outliers,^NDX,2020-03-12,return_outlier,index_extreme_day; return=-9.27%; z=10.4; S&P500 same day=-9.51%
+118,prices.outliers,AAPL,2020-03-13,return_outlier,market_wide_event; return=11.98%; z=8.7; S&P500 same day=9.29%
+119,prices.outliers,AMZN,2020-03-13,return_outlier,market_wide_event; return=6.46%; z=5.6; S&P500 same day=9.29%
+120,prices.outliers,BLK,2020-03-13,return_outlier,market_wide_event; return=7.14%; z=5.7; S&P500 same day=9.29%
+121,prices.outliers,GOOGL,2020-03-13,return_outlier,market_wide_event; return=9.24%; z=8.4; S&P500 same day=9.29%
+122,prices.outliers,GS,2020-03-13,return_outlier,market_wide_event; return=17.58%; z=12.7; S&P500 same day=9.29%
+123,prices.outliers,JNJ,2020-03-13,return_outlier,market_wide_event; return=7.08%; z=9.2; S&P500 same day=9.29%
+124,prices.outliers,JPM,2020-03-13,return_outlier,market_wide_event; return=18.01%; z=17.8; S&P500 same day=9.29%
+125,prices.outliers,LLY,2020-03-13,return_outlier,market_wide_event; return=10.59%; z=9.3; S&P500 same day=9.29%
+126,prices.outliers,MA,2020-03-13,return_outlier,market_wide_event; return=11.81%; z=11.2; S&P500 same day=9.29%
+127,prices.outliers,META,2020-03-13,return_outlier,market_wide_event; return=10.23%; z=7.0; S&P500 same day=9.29%
+128,prices.outliers,MS,2020-03-13,return_outlier,market_wide_event; return=19.77%; z=15.4; S&P500 same day=9.29%
+129,prices.outliers,MSFT,2020-03-13,return_outlier,market_wide_event; return=14.22%; z=11.8; S&P500 same day=9.29%
+130,prices.outliers,NVDA,2020-03-13,return_outlier,market_wide_event; return=11.34%; z=5.7; S&P500 same day=9.29%
+131,prices.outliers,PEP,2020-03-13,return_outlier,market_wide_event; return=10.50%; z=14.0; S&P500 same day=9.29%
+132,prices.outliers,URTH,2020-03-13,return_outlier,market_wide_event; return=8.10%; z=12.4; S&P500 same day=9.29%
+133,prices.outliers,V,2020-03-13,return_outlier,market_wide_event; return=9.84%; z=9.1; S&P500 same day=9.29%
+134,prices.outliers,WMT,2020-03-13,return_outlier,market_wide_event; return=9.66%; z=12.7; S&P500 same day=9.29%
+135,prices.outliers,^GSPC,2020-03-13,return_outlier,index_extreme_day; return=9.29%; z=14.1; S&P500 same day=9.29%
+136,prices.outliers,^NDX,2020-03-13,return_outlier,index_extreme_day; return=10.07%; z=10.9; S&P500 same day=9.29%
+137,prices.outliers,AAPL,2020-03-16,return_outlier,market_wide_event; return=-12.86%; z=9.6; S&P500 same day=-11.98%
+138,prices.outliers,BLK,2020-03-16,return_outlier,market_wide_event; return=-13.65%; z=11.1; S&P500 same day=-11.98%
+139,prices.outliers,GOOGL,2020-03-16,return_outlier,market_wide_event; return=-11.63%; z=10.7; S&P500 same day=-11.98%
+140,prices.outliers,GS,2020-03-16,return_outlier,market_wide_event; return=-12.71%; z=9.2; S&P500 same day=-11.98%
+141,prices.outliers,JNJ,2020-03-16,return_outlier,market_wide_event; return=-5.33%; z=7.0; S&P500 same day=-11.98%
+142,prices.outliers,JPM,2020-03-16,return_outlier,market_wide_event; return=-14.96%; z=14.8; S&P500 same day=-11.98%
+143,prices.outliers,KO,2020-03-16,return_outlier,market_wide_event; return=-6.62%; z=8.5; S&P500 same day=-11.98%
+144,prices.outliers,LLY,2020-03-16,return_outlier,market_wide_event; return=-7.17%; z=6.5; S&P500 same day=-11.98%
+145,prices.outliers,MA,2020-03-16,return_outlier,market_wide_event; return=-12.73%; z=12.5; S&P500 same day=-11.98%
+146,prices.outliers,META,2020-03-16,return_outlier,market_wide_event; return=-14.25%; z=9.8; S&P500 same day=-11.98%
+147,prices.outliers,MS,2020-03-16,return_outlier,market_wide_event; return=-15.60%; z=12.2; S&P500 same day=-11.98%
+148,prices.outliers,MSFT,2020-03-16,return_outlier,market_wide_event; return=-14.74%; z=12.4; S&P500 same day=-11.98%
+149,prices.outliers,NVDA,2020-03-16,return_outlier,market_wide_event; return=-18.45%; z=9.4; S&P500 same day=-11.98%
+150,prices.outliers,PEP,2020-03-16,return_outlier,market_wide_event; return=-11.27%; z=15.1; S&P500 same day=-11.98%
+151,prices.outliers,TSLA,2020-03-16,return_outlier,market_wide_event; return=-18.58%; z=7.5; S&P500 same day=-11.98%
+152,prices.outliers,URTH,2020-03-16,return_outlier,market_wide_event; return=-11.38%; z=17.8; S&P500 same day=-11.98%
+153,prices.outliers,V,2020-03-16,return_outlier,market_wide_event; return=-13.55%; z=12.8; S&P500 same day=-11.98%
+154,prices.outliers,WMT,2020-03-16,return_outlier,market_wide_event; return=-6.43%; z=8.7; S&P500 same day=-11.98%
+155,prices.outliers,^GSPC,2020-03-16,return_outlier,index_extreme_day; return=-11.98%; z=18.0; S&P500 same day=-11.98%
+156,prices.outliers,^NDX,2020-03-16,return_outlier,index_extreme_day; return=-12.19%; z=13.6; S&P500 same day=-11.98%
+157,prices.outliers,AMZN,2020-03-17,return_outlier,market_wide_event; return=7.03%; z=6.0; S&P500 same day=6.00%
+158,prices.outliers,BLK,2020-03-17,return_outlier,market_wide_event; return=8.25%; z=6.4; S&P500 same day=6.00%
+159,prices.outliers,JNJ,2020-03-17,return_outlier,market_wide_event; return=7.44%; z=9.6; S&P500 same day=6.00%
+160,prices.outliers,JPM,2020-03-17,return_outlier,market_wide_event; return=6.11%; z=5.8; S&P500 same day=6.00%
+161,prices.outliers,KO,2020-03-17,return_outlier,market_wide_event; return=4.24%; z=5.3; S&P500 same day=6.00%
+162,prices.outliers,LLY,2020-03-17,return_outlier,market_wide_event; return=10.68%; z=9.3; S&P500 same day=6.00%
+163,prices.outliers,MS,2020-03-17,return_outlier,market_wide_event; return=6.76%; z=5.1; S&P500 same day=6.00%
+164,prices.outliers,MSFT,2020-03-17,return_outlier,market_wide_event; return=8.23%; z=6.7; S&P500 same day=6.00%
+165,prices.outliers,NVDA,2020-03-17,return_outlier,market_wide_event; return=10.63%; z=5.2; S&P500 same day=6.00%
+166,prices.outliers,PEP,2020-03-17,return_outlier,market_wide_event; return=12.94%; z=17.1; S&P500 same day=6.00%
+167,prices.outliers,URTH,2020-03-17,return_outlier,market_wide_event; return=5.67%; z=8.6; S&P500 same day=6.00%
+168,prices.outliers,WMT,2020-03-17,return_outlier,market_wide_event; return=11.71%; z=15.4; S&P500 same day=6.00%
+169,prices.outliers,^GSPC,2020-03-17,return_outlier,index_extreme_day; return=6.00%; z=8.8; S&P500 same day=6.00%
+170,prices.outliers,^NDX,2020-03-17,return_outlier,index_extreme_day; return=6.46%; z=6.9; S&P500 same day=6.00%
+171,prices.outliers,GS,2020-03-18,return_outlier,market_wide_event; return=-11.75%; z=8.4; S&P500 same day=-5.18%
+172,prices.outliers,JPM,2020-03-18,return_outlier,market_wide_event; return=-10.53%; z=10.3; S&P500 same day=-5.18%
+173,prices.outliers,KO,2020-03-18,return_outlier,market_wide_event; return=-4.94%; z=6.3; S&P500 same day=-5.18%
+174,prices.outliers,MS,2020-03-18,return_outlier,market_wide_event; return=-9.00%; z=6.8; S&P500 same day=-5.18%
+175,prices.outliers,PEP,2020-03-18,return_outlier,market_wide_event; return=-5.32%; z=7.1; S&P500 same day=-5.18%
+176,prices.outliers,TSLA,2020-03-18,return_outlier,market_wide_event; return=-16.03%; z=6.4; S&P500 same day=-5.18%
+177,prices.outliers,URTH,2020-03-18,return_outlier,market_wide_event; return=-5.57%; z=8.8; S&P500 same day=-5.18%
+178,prices.outliers,V,2020-03-18,return_outlier,market_wide_event; return=-5.96%; z=5.7; S&P500 same day=-5.18%
+179,prices.outliers,^GSPC,2020-03-18,return_outlier,index_extreme_day; return=-5.18%; z=7.8; S&P500 same day=-5.18%
+180,prices.outliers,JNJ,2020-03-19,return_outlier,idiosyncratic_check; return=-5.86%; z=7.7; S&P500 same day=0.47%
+181,prices.outliers,KO,2020-03-19,return_outlier,idiosyncratic_check; return=-6.73%; z=8.6; S&P500 same day=0.47%
+182,prices.outliers,LLY,2020-03-19,return_outlier,idiosyncratic_check; return=-6.99%; z=6.3; S&P500 same day=0.47%
+183,prices.outliers,TSLA,2020-03-19,return_outlier,idiosyncratic_check; return=18.39%; z=7.0; S&P500 same day=0.47%
+184,prices.outliers,BLK,2020-03-20,return_outlier,market_wide_event; return=-10.73%; z=8.4; S&P500 same day=-4.34%
+185,prices.outliers,GS,2020-03-20,return_outlier,market_wide_event; return=-7.41%; z=5.3; S&P500 same day=-4.34%
+186,prices.outliers,JNJ,2020-03-20,return_outlier,market_wide_event; return=-5.64%; z=7.4; S&P500 same day=-4.34%
+187,prices.outliers,KO,2020-03-20,return_outlier,market_wide_event; return=-8.44%; z=10.7; S&P500 same day=-4.34%
+188,prices.outliers,LLY,2020-03-20,return_outlier,market_wide_event; return=-8.03%; z=7.2; S&P500 same day=-4.34%
+189,prices.outliers,MA,2020-03-20,return_outlier,market_wide_event; return=-6.92%; z=6.9; S&P500 same day=-4.34%
+190,prices.outliers,PEP,2020-03-20,return_outlier,market_wide_event; return=-11.43%; z=14.8; S&P500 same day=-4.34%
+191,prices.outliers,URTH,2020-03-20,return_outlier,market_wide_event; return=-3.27%; z=5.2; S&P500 same day=-4.34%
+192,prices.outliers,WMT,2020-03-20,return_outlier,market_wide_event; return=-4.59%; z=6.2; S&P500 same day=-4.34%
+193,prices.outliers,^GSPC,2020-03-20,return_outlier,index_extreme_day; return=-4.34%; z=6.6; S&P500 same day=-4.34%
+194,prices.outliers,BLK,2020-03-23,return_outlier,idiosyncratic_check; return=-7.70%; z=6.1; S&P500 same day=-2.93%
+195,prices.outliers,JNJ,2020-03-23,return_outlier,idiosyncratic_check; return=-7.30%; z=9.5; S&P500 same day=-2.93%
+196,prices.outliers,JPM,2020-03-23,return_outlier,idiosyncratic_check; return=-5.35%; z=5.1; S&P500 same day=-2.93%
+197,prices.outliers,V,2020-03-23,return_outlier,idiosyncratic_check; return=-7.55%; z=7.0; S&P500 same day=-2.93%
+198,prices.outliers,AAPL,2020-03-24,return_outlier,market_wide_event; return=10.03%; z=7.1; S&P500 same day=9.38%
+199,prices.outliers,BLK,2020-03-24,return_outlier,market_wide_event; return=13.52%; z=10.3; S&P500 same day=9.38%
+200,prices.outliers,GOOGL,2020-03-24,return_outlier,market_wide_event; return=7.20%; z=6.3; S&P500 same day=9.38%
+201,prices.outliers,GS,2020-03-24,return_outlier,market_wide_event; return=13.80%; z=9.6; S&P500 same day=9.38%
+202,prices.outliers,JNJ,2020-03-24,return_outlier,market_wide_event; return=7.23%; z=9.2; S&P500 same day=9.38%
+203,prices.outliers,JPM,2020-03-24,return_outlier,market_wide_event; return=11.89%; z=10.9; S&P500 same day=9.38%
+204,prices.outliers,KO,2020-03-24,return_outlier,market_wide_event; return=5.03%; z=6.3; S&P500 same day=9.38%
+205,prices.outliers,MA,2020-03-24,return_outlier,market_wide_event; return=16.61%; z=15.8; S&P500 same day=9.38%
+206,prices.outliers,META,2020-03-24,return_outlier,market_wide_event; return=8.70%; z=5.7; S&P500 same day=9.38%
+207,prices.outliers,MS,2020-03-24,return_outlier,market_wide_event; return=19.45%; z=14.4; S&P500 same day=9.38%
+208,prices.outliers,MSFT,2020-03-24,return_outlier,market_wide_event; return=9.09%; z=7.2; S&P500 same day=9.38%
+209,prices.outliers,NVDA,2020-03-24,return_outlier,market_wide_event; return=17.16%; z=8.3; S&P500 same day=9.38%
+210,prices.outliers,PEP,2020-03-24,return_outlier,market_wide_event; return=8.23%; z=10.4; S&P500 same day=9.38%
+211,prices.outliers,TSLA,2020-03-24,return_outlier,market_wide_event; return=16.28%; z=6.3; S&P500 same day=9.38%
+212,prices.outliers,URTH,2020-03-24,return_outlier,market_wide_event; return=9.10%; z=13.7; S&P500 same day=9.38%
+213,prices.outliers,V,2020-03-24,return_outlier,market_wide_event; return=13.84%; z=12.3; S&P500 same day=9.38%
+214,prices.outliers,^GSPC,2020-03-24,return_outlier,index_extreme_day; return=9.38%; z=13.5; S&P500 same day=9.38%
+215,prices.outliers,^NDX,2020-03-24,return_outlier,index_extreme_day; return=7.81%; z=8.3; S&P500 same day=9.38%
+216,prices.outliers,BLK,2020-03-25,return_outlier,idiosyncratic_check; return=7.98%; z=6.0; S&P500 same day=1.15%
+217,prices.outliers,KO,2020-03-25,return_outlier,idiosyncratic_check; return=5.48%; z=6.8; S&P500 same day=1.15%
+218,prices.outliers,MA,2020-03-25,return_outlier,idiosyncratic_check; return=8.19%; z=7.6; S&P500 same day=1.15%
+219,prices.outliers,WMT,2020-03-25,return_outlier,idiosyncratic_check; return=-4.89%; z=6.6; S&P500 same day=1.15%
+220,prices.outliers,BLK,2020-03-26,return_outlier,market_wide_event; return=12.59%; z=9.5; S&P500 same day=6.24%
+221,prices.outliers,JNJ,2020-03-26,return_outlier,market_wide_event; return=6.01%; z=7.6; S&P500 same day=6.24%
+222,prices.outliers,JPM,2020-03-26,return_outlier,market_wide_event; return=6.97%; z=6.2; S&P500 same day=6.24%
+223,prices.outliers,KO,2020-03-26,return_outlier,market_wide_event; return=6.44%; z=7.9; S&P500 same day=6.24%
+224,prices.outliers,LLY,2020-03-26,return_outlier,market_wide_event; return=10.18%; z=8.5; S&P500 same day=6.24%
+225,prices.outliers,PEP,2020-03-26,return_outlier,market_wide_event; return=6.90%; z=8.6; S&P500 same day=6.24%
+226,prices.outliers,URTH,2020-03-26,return_outlier,market_wide_event; return=5.59%; z=8.3; S&P500 same day=6.24%
+227,prices.outliers,^GSPC,2020-03-26,return_outlier,index_extreme_day; return=6.24%; z=8.9; S&P500 same day=6.24%
+228,prices.outliers,^NDX,2020-03-26,return_outlier,index_extreme_day; return=5.72%; z=6.0; S&P500 same day=6.24%
+229,prices.outliers,JPM,2020-03-27,return_outlier,market_wide_event; return=-7.12%; z=6.7; S&P500 same day=-3.37%
+230,prices.outliers,MA,2020-03-27,return_outlier,market_wide_event; return=-5.90%; z=5.8; S&P500 same day=-3.37%
+231,prices.outliers,^GSPC,2020-03-27,return_outlier,index_extreme_day; return=-3.37%; z=5.0; S&P500 same day=-3.37%
+232,prices.outliers,JNJ,2020-03-30,return_outlier,market_wide_event; return=8.00%; z=10.1; S&P500 same day=3.35%
+233,prices.outliers,KO,2020-03-30,return_outlier,market_wide_event; return=5.12%; z=6.1; S&P500 same day=3.35%
+234,prices.outliers,MSFT,2020-03-30,return_outlier,market_wide_event; return=7.03%; z=5.4; S&P500 same day=3.35%
+235,prices.outliers,PEP,2020-03-30,return_outlier,market_wide_event; return=4.17%; z=5.2; S&P500 same day=3.35%
+236,prices.outliers,WMT,2020-03-30,return_outlier,market_wide_event; return=5.12%; z=6.6; S&P500 same day=3.35%
+237,prices.outliers,PEP,2020-03-31,return_outlier,idiosyncratic_check; return=-4.29%; z=5.4; S&P500 same day=-1.60%
+238,prices.outliers,BLK,2020-04-01,return_outlier,market_wide_event; return=-6.92%; z=5.3; S&P500 same day=-4.41%
+239,prices.outliers,JPM,2020-04-01,return_outlier,market_wide_event; return=-6.30%; z=5.7; S&P500 same day=-4.41%
+240,prices.outliers,KO,2020-04-01,return_outlier,market_wide_event; return=-4.81%; z=5.7; S&P500 same day=-4.41%
+241,prices.outliers,MA,2020-04-01,return_outlier,market_wide_event; return=-5.36%; z=5.3; S&P500 same day=-4.41%
+242,prices.outliers,MS,2020-04-01,return_outlier,market_wide_event; return=-7.00%; z=5.0; S&P500 same day=-4.41%
+243,prices.outliers,URTH,2020-04-01,return_outlier,market_wide_event; return=-4.53%; z=6.9; S&P500 same day=-4.41%
+244,prices.outliers,^GSPC,2020-04-01,return_outlier,index_extreme_day; return=-4.41%; z=6.5; S&P500 same day=-4.41%
+245,prices.outliers,PEP,2020-04-02,return_outlier,idiosyncratic_check; return=4.86%; z=5.9; S&P500 same day=2.28%
+246,prices.outliers,WMT,2020-04-02,return_outlier,idiosyncratic_check; return=3.95%; z=5.1; S&P500 same day=2.28%
+247,prices.outliers,AAPL,2020-04-06,return_outlier,market_wide_event; return=8.72%; z=6.0; S&P500 same day=7.03%
+248,prices.outliers,BLK,2020-04-06,return_outlier,market_wide_event; return=7.52%; z=5.4; S&P500 same day=7.03%
+249,prices.outliers,GOOGL,2020-04-06,return_outlier,market_wide_event; return=8.28%; z=6.6; S&P500 same day=7.03%
+250,prices.outliers,GS,2020-04-06,return_outlier,market_wide_event; return=7.69%; z=5.3; S&P500 same day=7.03%
+251,prices.outliers,JPM,2020-04-06,return_outlier,market_wide_event; return=6.44%; z=5.5; S&P500 same day=7.03%
+252,prices.outliers,KO,2020-04-06,return_outlier,market_wide_event; return=6.48%; z=7.3; S&P500 same day=7.03%
+253,prices.outliers,MA,2020-04-06,return_outlier,market_wide_event; return=12.20%; z=10.7; S&P500 same day=7.03%
+254,prices.outliers,MS,2020-04-06,return_outlier,market_wide_event; return=9.34%; z=6.4; S&P500 same day=7.03%
+255,prices.outliers,MSFT,2020-04-06,return_outlier,market_wide_event; return=7.44%; z=5.2; S&P500 same day=7.03%
+256,prices.outliers,PEP,2020-04-06,return_outlier,market_wide_event; return=5.27%; z=6.4; S&P500 same day=7.03%
+257,prices.outliers,URTH,2020-04-06,return_outlier,market_wide_event; return=6.31%; z=9.2; S&P500 same day=7.03%
+258,prices.outliers,V,2020-04-06,return_outlier,market_wide_event; return=11.58%; z=9.8; S&P500 same day=7.03%
+259,prices.outliers,WMT,2020-04-06,return_outlier,market_wide_event; return=5.52%; z=7.1; S&P500 same day=7.03%
+260,prices.outliers,^GSPC,2020-04-06,return_outlier,index_extreme_day; return=7.03%; z=9.9; S&P500 same day=7.03%
+261,prices.outliers,^NDX,2020-04-06,return_outlier,index_extreme_day; return=7.35%; z=7.2; S&P500 same day=7.03%
+262,prices.outliers,JPM,2020-04-09,return_outlier,idiosyncratic_check; return=8.97%; z=7.6; S&P500 same day=1.45%
+263,prices.outliers,AMZN,2020-04-13,return_outlier,idiosyncratic_check; return=6.17%; z=5.0; S&P500 same day=-1.01%
+264,prices.outliers,JNJ,2020-04-14,return_outlier,market_wide_event; return=4.48%; z=5.2; S&P500 same day=3.06%
+265,prices.outliers,PEP,2020-04-14,return_outlier,market_wide_event; return=5.74%; z=6.8; S&P500 same day=3.06%
+266,prices.outliers,JPM,2020-04-17,return_outlier,idiosyncratic_check; return=8.99%; z=7.5; S&P500 same day=2.68%
+267,prices.outliers,GOOGL,2020-04-29,return_outlier,idiosyncratic_check; return=8.89%; z=7.0; S&P500 same day=2.66%
+268,prices.outliers,MA,2020-04-29,return_outlier,idiosyncratic_check; return=7.21%; z=5.5; S&P500 same day=2.66%
+269,prices.outliers,AMZN,2020-05-01,return_outlier,idiosyncratic_check; return=-7.60%; z=5.9; S&P500 same day=-2.81%
+270,prices.outliers,BLK,2020-05-12,return_outlier,idiosyncratic_check; return=-7.84%; z=5.4; S&P500 same day=-2.05%
+271,prices.outliers,GS,2020-05-26,return_outlier,idiosyncratic_check; return=8.96%; z=5.5; S&P500 same day=1.23%
+272,prices.outliers,MS,2020-05-26,return_outlier,idiosyncratic_check; return=8.87%; z=5.2; S&P500 same day=1.23%
+273,prices.outliers,GS,2020-06-11,return_outlier,market_wide_event; return=-9.08%; z=5.3; S&P500 same day=-5.89%
+274,prices.outliers,JPM,2020-06-11,return_outlier,market_wide_event; return=-8.34%; z=5.5; S&P500 same day=-5.89%
+275,prices.outliers,KO,2020-06-11,return_outlier,market_wide_event; return=-6.33%; z=6.2; S&P500 same day=-5.89%
+276,prices.outliers,MA,2020-06-11,return_outlier,market_wide_event; return=-6.99%; z=5.3; S&P500 same day=-5.89%
+277,prices.outliers,PEP,2020-06-11,return_outlier,market_wide_event; return=-4.69%; z=5.4; S&P500 same day=-5.89%
+278,prices.outliers,URTH,2020-06-11,return_outlier,market_wide_event; return=-5.68%; z=6.9; S&P500 same day=-5.89%
+279,prices.outliers,^GSPC,2020-06-11,return_outlier,index_extreme_day; return=-5.89%; z=6.7; S&P500 same day=-5.89%
+280,prices.outliers,LLY,2020-06-16,return_outlier,idiosyncratic_check; return=15.68%; z=12.1; S&P500 same day=1.90%
+281,prices.outliers,WMT,2020-07-07,return_outlier,idiosyncratic_check; return=6.78%; z=8.1; S&P500 same day=-1.08%
+282,prices.outliers,AMZN,2020-07-20,return_outlier,idiosyncratic_check; return=7.93%; z=5.4; S&P500 same day=0.84%
+283,prices.outliers,AAPL,2020-07-31,return_outlier,idiosyncratic_check; return=10.47%; z=6.4; S&P500 same day=0.77%
+284,prices.outliers,WMT,2020-08-27,return_outlier,idiosyncratic_check; return=4.54%; z=5.6; S&P500 same day=0.17%
+285,prices.outliers,WMT,2020-09-01,return_outlier,idiosyncratic_check; return=6.29%; z=7.3; S&P500 same day=0.75%
+286,prices.outliers,AAPL,2020-09-03,return_outlier,market_wide_event; return=-8.01%; z=5.2; S&P500 same day=-3.51%
+287,prices.outliers,TSLA,2020-09-08,return_outlier,idiosyncratic_check; return=-21.06%; z=6.4; S&P500 same day=-2.78%
+288,prices.outliers,LLY,2020-10-27,return_outlier,idiosyncratic_check; return=-6.92%; z=5.1; S&P500 same day=-0.30%
+289,prices.outliers,MA,2020-10-28,return_outlier,market_wide_event; return=-8.11%; z=5.1; S&P500 same day=-3.53%
+290,prices.outliers,LLY,2020-11-04,return_outlier,idiosyncratic_check; return=13.44%; z=10.0; S&P500 same day=2.20%
+291,prices.outliers,JPM,2020-11-09,return_outlier,idiosyncratic_check; return=13.54%; z=6.8; S&P500 same day=1.17%
+292,prices.outliers,KO,2020-11-09,return_outlier,idiosyncratic_check; return=6.31%; z=5.6; S&P500 same day=1.17%
+293,prices.outliers,MA,2020-11-09,return_outlier,idiosyncratic_check; return=9.86%; z=5.6; S&P500 same day=1.17%
+294,prices.outliers,LLY,2021-01-11,return_outlier,idiosyncratic_check; return=11.74%; z=7.6; S&P500 same day=-0.66%
+295,prices.outliers,WMT,2021-02-18,return_outlier,idiosyncratic_check; return=-6.48%; z=5.5; S&P500 same day=-0.44%
+296,prices.outliers,LLY,2021-03-15,return_outlier,idiosyncratic_check; return=-9.09%; z=5.7; S&P500 same day=0.65%
+297,prices.outliers,LLY,2021-06-07,return_outlier,idiosyncratic_check; return=10.15%; z=7.0; S&P500 same day=-0.08%
+298,prices.outliers,V,2021-10-27,return_outlier,idiosyncratic_check; return=-6.92%; z=5.8; S&P500 same day=-0.51%
+299,prices.outliers,NVDA,2021-11-04,return_outlier,idiosyncratic_check; return=12.04%; z=5.5; S&P500 same day=0.42%
+300,prices.outliers,LLY,2021-12-15,return_outlier,idiosyncratic_check; return=10.39%; z=8.2; S&P500 same day=1.63%
+301,prices.outliers,TSLA,2022-01-03,return_outlier,idiosyncratic_check; return=13.53%; z=5.2; S&P500 same day=0.64%
+302,prices.outliers,AAPL,2022-01-28,return_outlier,idiosyncratic_check; return=6.98%; z=5.0; S&P500 same day=2.43%
+303,prices.outliers,MA,2022-01-28,return_outlier,idiosyncratic_check; return=9.12%; z=6.1; S&P500 same day=2.43%
+304,prices.outliers,V,2022-01-28,return_outlier,idiosyncratic_check; return=10.60%; z=8.2; S&P500 same day=2.43%
+305,prices.outliers,GOOGL,2022-02-02,return_outlier,idiosyncratic_check; return=7.52%; z=6.5; S&P500 same day=0.94%
+306,prices.outliers,AMZN,2022-02-03,return_outlier,idiosyncratic_check; return=-7.81%; z=5.5; S&P500 same day=-2.44%
+307,prices.outliers,META,2022-02-03,return_outlier,idiosyncratic_check; return=-26.39%; z=14.7; S&P500 same day=-2.44%
+308,prices.outliers,AMZN,2022-02-04,return_outlier,idiosyncratic_check; return=13.54%; z=9.6; S&P500 same day=0.52%
+309,prices.outliers,JNJ,2022-02-25,return_outlier,idiosyncratic_check; return=4.97%; z=6.1; S&P500 same day=2.24%
+310,prices.outliers,KO,2022-02-25,return_outlier,idiosyncratic_check; return=3.87%; z=5.3; S&P500 same day=2.24%
+311,prices.outliers,KO,2022-03-08,return_outlier,idiosyncratic_check; return=-3.96%; z=5.7; S&P500 same day=-0.72%
+312,prices.outliers,META,2022-04-28,return_outlier,idiosyncratic_check; return=17.59%; z=9.0; S&P500 same day=2.47%
+313,prices.outliers,AMZN,2022-04-29,return_outlier,market_wide_event; return=-14.05%; z=9.1; S&P500 same day=-3.63%
+314,prices.outliers,WMT,2022-05-17,return_outlier,idiosyncratic_check; return=-11.38%; z=11.8; S&P500 same day=2.02%
+315,prices.outliers,KO,2022-05-18,return_outlier,market_wide_event; return=-6.96%; z=9.2; S&P500 same day=-4.04%
+316,prices.outliers,PEP,2022-05-18,return_outlier,market_wide_event; return=-6.20%; z=9.0; S&P500 same day=-4.04%
+317,prices.outliers,WMT,2022-05-18,return_outlier,market_wide_event; return=-6.79%; z=6.9; S&P500 same day=-4.04%
+318,prices.outliers,WMT,2022-07-26,return_outlier,idiosyncratic_check; return=-7.60%; z=6.9; S&P500 same day=-1.15%
+319,prices.outliers,AMZN,2022-07-29,return_outlier,idiosyncratic_check; return=10.36%; z=5.1; S&P500 same day=1.42%
+320,prices.outliers,META,2022-10-27,return_outlier,idiosyncratic_check; return=-24.56%; z=8.9; S&P500 same day=-0.61%
+321,prices.outliers,BLK,2022-11-10,return_outlier,market_wide_event; return=13.47%; z=6.7; S&P500 same day=5.54%
+322,prices.outliers,META,2023-02-02,return_outlier,idiosyncratic_check; return=23.28%; z=7.9; S&P500 same day=1.47%
+323,prices.outliers,META,2023-04-27,return_outlier,idiosyncratic_check; return=13.93%; z=5.9; S&P500 same day=1.96%
+324,prices.outliers,NVDA,2023-05-25,return_outlier,idiosyncratic_check; return=24.37%; z=7.7; S&P500 same day=0.88%
+325,prices.outliers,JNJ,2023-07-20,return_outlier,idiosyncratic_check; return=6.07%; z=7.9; S&P500 same day=-0.68%
+326,prices.outliers,LLY,2023-08-08,return_outlier,idiosyncratic_check; return=14.87%; z=11.0; S&P500 same day=-0.42%
+327,prices.outliers,KO,2023-10-05,return_outlier,idiosyncratic_check; return=-4.83%; z=6.2; S&P500 same day=-0.13%
+328,prices.outliers,PEP,2023-10-05,return_outlier,idiosyncratic_check; return=-5.22%; z=6.2; S&P500 same day=-0.13%
+329,prices.outliers,GOOGL,2023-10-25,return_outlier,idiosyncratic_check; return=-9.51%; z=5.3; S&P500 same day=-1.43%
+330,prices.outliers,MA,2023-10-26,return_outlier,idiosyncratic_check; return=-5.62%; z=5.2; S&P500 same day=-1.18%
+331,prices.outliers,WMT,2023-11-16,return_outlier,idiosyncratic_check; return=-8.09%; z=10.1; S&P500 same day=0.12%
+332,prices.outliers,META,2024-02-02,return_outlier,idiosyncratic_check; return=20.32%; z=11.8; S&P500 same day=1.07%
+333,prices.outliers,NVDA,2024-02-22,return_outlier,idiosyncratic_check; return=16.40%; z=7.0; S&P500 same day=2.11%
+334,prices.outliers,JPM,2024-04-12,return_outlier,idiosyncratic_check; return=-6.47%; z=7.5; S&P500 same day=-1.46%
+335,prices.outliers,META,2024-04-25,return_outlier,idiosyncratic_check; return=-10.56%; z=6.2; S&P500 same day=-0.46%
+336,prices.outliers,GOOGL,2024-04-26,return_outlier,idiosyncratic_check; return=10.22%; z=7.0; S&P500 same day=1.02%
+337,prices.outliers,TSLA,2024-04-29,return_outlier,idiosyncratic_check; return=15.31%; z=5.9; S&P500 same day=0.32%
+338,prices.outliers,JNJ,2024-05-01,return_outlier,idiosyncratic_check; return=4.56%; z=6.4; S&P500 same day=-0.34%
+339,prices.outliers,AAPL,2024-05-03,return_outlier,idiosyncratic_check; return=5.98%; z=5.5; S&P500 same day=1.26%
+340,prices.outliers,WMT,2024-05-16,return_outlier,idiosyncratic_check; return=6.99%; z=9.3; S&P500 same day=-0.21%
+341,prices.outliers,JPM,2024-05-20,return_outlier,idiosyncratic_check; return=-4.50%; z=5.4; S&P500 same day=0.09%
+342,prices.outliers,AAPL,2024-06-11,return_outlier,idiosyncratic_check; return=7.26%; z=6.6; S&P500 same day=0.27%
+343,prices.outliers,LLY,2024-07-18,return_outlier,idiosyncratic_check; return=-6.26%; z=5.2; S&P500 same day=-0.78%
+344,prices.outliers,AMZN,2024-08-02,return_outlier,idiosyncratic_check; return=-8.78%; z=5.5; S&P500 same day=-1.84%
+345,prices.outliers,LLY,2024-08-08,return_outlier,idiosyncratic_check; return=9.48%; z=6.7; S&P500 same day=2.30%
+346,prices.outliers,WMT,2024-08-15,return_outlier,idiosyncratic_check; return=6.58%; z=7.4; S&P500 same day=1.61%
+347,prices.outliers,JPM,2024-09-10,return_outlier,idiosyncratic_check; return=-5.19%; z=5.7; S&P500 same day=0.45%
+348,prices.outliers,V,2024-09-24,return_outlier,idiosyncratic_check; return=-5.49%; z=6.8; S&P500 same day=0.25%
+349,prices.outliers,MS,2024-10-16,return_outlier,idiosyncratic_check; return=6.50%; z=5.1; S&P500 same day=0.47%
+350,prices.outliers,TSLA,2024-10-24,return_outlier,idiosyncratic_check; return=21.92%; z=7.8; S&P500 same day=0.21%
+351,prices.outliers,LLY,2024-10-30,return_outlier,idiosyncratic_check; return=-6.28%; z=5.2; S&P500 same day=-0.33%
+352,prices.outliers,MSFT,2024-10-31,return_outlier,idiosyncratic_check; return=-6.05%; z=5.3; S&P500 same day=-1.86%
+353,prices.outliers,GS,2024-11-06,return_outlier,idiosyncratic_check; return=13.10%; z=10.5; S&P500 same day=2.53%
+354,prices.outliers,JPM,2024-11-06,return_outlier,idiosyncratic_check; return=11.54%; z=12.1; S&P500 same day=2.53%
+355,prices.outliers,MS,2024-11-06,return_outlier,idiosyncratic_check; return=11.61%; z=9.2; S&P500 same day=2.53%
+356,prices.outliers,TSLA,2024-11-06,return_outlier,idiosyncratic_check; return=14.75%; z=5.1; S&P500 same day=2.53%
+357,prices.outliers,V,2024-11-06,return_outlier,idiosyncratic_check; return=4.81%; z=5.6; S&P500 same day=2.53%
+358,prices.outliers,PEP,2024-11-15,return_outlier,idiosyncratic_check; return=-3.95%; z=5.1; S&P500 same day=-1.32%
+359,prices.outliers,JNJ,2025-01-27,return_outlier,idiosyncratic_check; return=4.13%; z=5.4; S&P500 same day=-1.46%
+360,prices.outliers,NVDA,2025-01-27,return_outlier,idiosyncratic_check; return=-16.97%; z=5.5; S&P500 same day=-1.46%
+361,prices.outliers,MSFT,2025-01-30,return_outlier,idiosyncratic_check; return=-6.18%; z=5.3; S&P500 same day=0.53%
+362,prices.outliers,BLK,2025-02-03,return_outlier,idiosyncratic_check; return=-5.74%; z=5.4; S&P500 same day=-0.76%
+363,prices.outliers,PEP,2025-02-04,return_outlier,idiosyncratic_check; return=-4.51%; z=5.6; S&P500 same day=0.72%
+364,prices.outliers,GOOGL,2025-02-05,return_outlier,idiosyncratic_check; return=-7.29%; z=5.2; S&P500 same day=0.39%
+365,prices.outliers,KO,2025-02-11,return_outlier,idiosyncratic_check; return=4.73%; z=5.9; S&P500 same day=0.03%
+366,prices.outliers,WMT,2025-02-20,return_outlier,idiosyncratic_check; return=-6.53%; z=7.2; S&P500 same day=-0.43%
+367,prices.outliers,MS,2025-03-10,return_outlier,idiosyncratic_check; return=-6.37%; z=5.0; S&P500 same day=-2.70%
+368,prices.outliers,JNJ,2025-04-01,return_outlier,idiosyncratic_check; return=-7.59%; z=9.5; S&P500 same day=0.38%
+369,prices.outliers,AAPL,2025-04-03,return_outlier,market_wide_event; return=-9.25%; z=7.6; S&P500 same day=-4.84%
+370,prices.outliers,AMZN,2025-04-03,return_outlier,market_wide_event; return=-8.98%; z=5.3; S&P500 same day=-4.84%
+371,prices.outliers,BLK,2025-04-03,return_outlier,market_wide_event; return=-7.71%; z=7.1; S&P500 same day=-4.84%
+372,prices.outliers,GS,2025-04-03,return_outlier,market_wide_event; return=-9.21%; z=6.4; S&P500 same day=-4.84%
+373,prices.outliers,JPM,2025-04-03,return_outlier,market_wide_event; return=-6.97%; z=6.1; S&P500 same day=-4.84%
+374,prices.outliers,META,2025-04-03,return_outlier,market_wide_event; return=-8.96%; z=5.8; S&P500 same day=-4.84%
+375,prices.outliers,MS,2025-04-03,return_outlier,market_wide_event; return=-9.51%; z=7.0; S&P500 same day=-4.84%
+376,prices.outliers,URTH,2025-04-03,return_outlier,market_wide_event; return=-4.11%; z=5.9; S&P500 same day=-4.84%
+377,prices.outliers,^GSPC,2025-04-03,return_outlier,index_extreme_day; return=-4.84%; z=7.4; S&P500 same day=-4.84%
+378,prices.outliers,^NDX,2025-04-03,return_outlier,index_extreme_day; return=-5.41%; z=5.4; S&P500 same day=-4.84%
+379,prices.outliers,AAPL,2025-04-04,return_outlier,market_wide_event; return=-7.29%; z=6.0; S&P500 same day=-5.97%
+380,prices.outliers,BLK,2025-04-04,return_outlier,market_wide_event; return=-7.33%; z=6.6; S&P500 same day=-5.97%
+381,prices.outliers,GS,2025-04-04,return_outlier,market_wide_event; return=-7.91%; z=5.5; S&P500 same day=-5.97%
+382,prices.outliers,JNJ,2025-04-04,return_outlier,market_wide_event; return=-4.12%; z=5.1; S&P500 same day=-5.97%
+383,prices.outliers,JPM,2025-04-04,return_outlier,market_wide_event; return=-7.48%; z=6.5; S&P500 same day=-5.97%
+384,prices.outliers,KO,2025-04-04,return_outlier,market_wide_event; return=-4.44%; z=5.4; S&P500 same day=-5.97%
+385,prices.outliers,MA,2025-04-04,return_outlier,market_wide_event; return=-7.69%; z=9.3; S&P500 same day=-5.97%
+386,prices.outliers,MS,2025-04-04,return_outlier,market_wide_event; return=-7.50%; z=5.5; S&P500 same day=-5.97%
+387,prices.outliers,URTH,2025-04-04,return_outlier,market_wide_event; return=-6.09%; z=8.6; S&P500 same day=-5.97%
+388,prices.outliers,V,2025-04-04,return_outlier,market_wide_event; return=-7.74%; z=8.4; S&P500 same day=-5.97%
+389,prices.outliers,^GSPC,2025-04-04,return_outlier,index_extreme_day; return=-5.97%; z=9.1; S&P500 same day=-5.97%
+390,prices.outliers,^NDX,2025-04-04,return_outlier,index_extreme_day; return=-6.07%; z=6.1; S&P500 same day=-5.97%
+391,prices.outliers,AAPL,2025-04-09,return_outlier,market_wide_event; return=15.33%; z=11.9; S&P500 same day=9.52%
+392,prices.outliers,AMZN,2025-04-09,return_outlier,market_wide_event; return=11.98%; z=6.9; S&P500 same day=9.52%
+393,prices.outliers,BLK,2025-04-09,return_outlier,market_wide_event; return=9.97%; z=8.9; S&P500 same day=9.52%
+394,prices.outliers,GOOGL,2025-04-09,return_outlier,market_wide_event; return=9.68%; z=6.0; S&P500 same day=9.52%
+395,prices.outliers,GS,2025-04-09,return_outlier,market_wide_event; return=11.82%; z=8.1; S&P500 same day=9.52%
+396,prices.outliers,JPM,2025-04-09,return_outlier,market_wide_event; return=8.06%; z=6.7; S&P500 same day=9.52%
+397,prices.outliers,MA,2025-04-09,return_outlier,market_wide_event; return=7.57%; z=9.0; S&P500 same day=9.52%
+398,prices.outliers,META,2025-04-09,return_outlier,market_wide_event; return=14.76%; z=9.1; S&P500 same day=9.52%
+399,prices.outliers,MS,2025-04-09,return_outlier,market_wide_event; return=11.35%; z=8.1; S&P500 same day=9.52%
+400,prices.outliers,MSFT,2025-04-09,return_outlier,market_wide_event; return=10.13%; z=8.5; S&P500 same day=9.52%
+401,prices.outliers,NVDA,2025-04-09,return_outlier,market_wide_event; return=18.72%; z=5.5; S&P500 same day=9.52%
+402,prices.outliers,TSLA,2025-04-09,return_outlier,market_wide_event; return=22.69%; z=5.7; S&P500 same day=9.52%
+403,prices.outliers,URTH,2025-04-09,return_outlier,market_wide_event; return=8.94%; z=12.2; S&P500 same day=9.52%
+404,prices.outliers,V,2025-04-09,return_outlier,market_wide_event; return=7.84%; z=8.0; S&P500 same day=9.52%
+405,prices.outliers,WMT,2025-04-09,return_outlier,market_wide_event; return=9.55%; z=8.5; S&P500 same day=9.52%
+406,prices.outliers,^GSPC,2025-04-09,return_outlier,index_extreme_day; return=9.52%; z=14.0; S&P500 same day=9.52%
+407,prices.outliers,^NDX,2025-04-09,return_outlier,index_extreme_day; return=12.02%; z=11.5; S&P500 same day=9.52%
+408,prices.outliers,^GSPC,2025-04-10,return_outlier,index_extreme_day; return=-3.46%; z=5.3; S&P500 same day=-3.46%
+409,prices.outliers,LLY,2025-04-17,return_outlier,idiosyncratic_check; return=14.30%; z=8.4; S&P500 same day=0.13%
+410,prices.outliers,LLY,2025-05-01,return_outlier,idiosyncratic_check; return=-11.66%; z=7.0; S&P500 same day=0.63%
+411,prices.outliers,MSFT,2025-05-01,return_outlier,idiosyncratic_check; return=7.63%; z=6.5; S&P500 same day=0.63%
+412,prices.outliers,MA,2025-06-13,return_outlier,idiosyncratic_check; return=-4.62%; z=5.1; S&P500 same day=-1.13%
+413,prices.outliers,V,2025-06-13,return_outlier,idiosyncratic_check; return=-4.99%; z=5.5; S&P500 same day=-1.13%
+414,prices.outliers,MA,2025-06-18,return_outlier,idiosyncratic_check; return=-5.39%; z=5.8; S&P500 same day=-0.03%
+415,prices.outliers,V,2025-06-18,return_outlier,idiosyncratic_check; return=-4.88%; z=5.4; S&P500 same day=-0.03%
+416,prices.outliers,BLK,2025-07-15,return_outlier,idiosyncratic_check; return=-5.88%; z=5.3; S&P500 same day=-0.40%
+417,prices.outliers,JNJ,2025-07-16,return_outlier,idiosyncratic_check; return=6.19%; z=6.8; S&P500 same day=0.32%
+418,prices.outliers,PEP,2025-07-17,return_outlier,idiosyncratic_check; return=7.45%; z=7.1; S&P500 same day=0.54%
+419,prices.outliers,META,2025-07-31,return_outlier,idiosyncratic_check; return=11.25%; z=6.9; S&P500 same day=-0.37%
+420,prices.outliers,LLY,2025-08-07,return_outlier,idiosyncratic_check; return=-14.14%; z=8.1; S&P500 same day=-0.08%
+421,prices.outliers,GOOGL,2025-09-03,return_outlier,idiosyncratic_check; return=9.14%; z=5.2; S&P500 same day=0.51%
+422,prices.outliers,META,2025-10-30,return_outlier,idiosyncratic_check; return=-11.33%; z=6.7; S&P500 same day=-0.99%
+423,prices.outliers,AMZN,2025-10-31,return_outlier,idiosyncratic_check; return=9.58%; z=5.4; S&P500 same day=0.26%
+424,prices.outliers,WMT,2025-11-20,return_outlier,idiosyncratic_check; return=6.46%; z=5.5; S&P500 same day=-1.56%
+425,prices.outliers,V,2025-12-11,return_outlier,idiosyncratic_check; return=6.11%; z=6.0; S&P500 same day=0.21%
+426,prices.outliers,BLK,2026-01-15,return_outlier,idiosyncratic_check; return=5.93%; z=5.1; S&P500 same day=0.26%
+427,prices.outliers,META,2026-01-29,return_outlier,idiosyncratic_check; return=10.40%; z=5.9; S&P500 same day=-0.13%
+428,prices.outliers,MSFT,2026-01-29,return_outlier,idiosyncratic_check; return=-9.99%; z=10.3; S&P500 same day=-0.13%
+429,prices.outliers,LLY,2026-02-04,return_outlier,idiosyncratic_check; return=10.33%; z=5.7; S&P500 same day=-0.51%
+430,prices.outliers,MA,2026-02-23,return_outlier,idiosyncratic_check; return=-5.77%; z=5.5; S&P500 same day=-1.04%
+431,prices.outliers,GS,2026-02-27,return_outlier,idiosyncratic_check; return=-7.47%; z=5.1; S&P500 same day=-0.43%
+432,prices.outliers,BLK,2026-03-06,return_outlier,idiosyncratic_check; return=-7.17%; z=5.9; S&P500 same day=-1.33%
+433,prices.outliers,V,2026-04-29,return_outlier,idiosyncratic_check; return=8.26%; z=8.5; S&P500 same day=-0.04%
+434,prices.outliers,GOOGL,2026-04-30,return_outlier,idiosyncratic_check; return=9.96%; z=6.5; S&P500 same day=1.02%
+435,prices.outliers,LLY,2026-04-30,return_outlier,idiosyncratic_check; return=9.80%; z=5.3; S&P500 same day=1.02%
+436,prices.outliers,META,2026-04-30,return_outlier,idiosyncratic_check; return=-8.55%; z=5.3; S&P500 same day=1.02%
+437,prices.outliers,WMT,2026-05-21,return_outlier,idiosyncratic_check; return=-7.27%; z=6.5; S&P500 same day=0.17%
+438,prices.outliers,MSFT,2026-05-29,return_outlier,idiosyncratic_check; return=5.45%; z=5.3; S&P500 same day=0.22%
+439,prices.outliers,^NDX,2026-06-05,return_outlier,index_extreme_day; return=-4.77%; z=5.7; S&P500 same day=-2.64%
+440,prices.outliers,AAPL,2026-06-25,return_outlier,idiosyncratic_check; return=-6.12%; z=6.2; S&P500 same day=-0.01%
+441,prices.outliers,META,2026-07-01,return_outlier,idiosyncratic_check; return=8.81%; z=5.3; S&P500 same day=-0.22%
+442,prices.outliers,GS,2026-07-14,return_outlier,idiosyncratic_check; return=9.00%; z=5.8; S&P500 same day=0.38%
+443,prices.outliers,BLK,2026-07-15,return_outlier,idiosyncratic_check; return=6.63%; z=5.1; S&P500 same day=0.38%
+444,prices.outliers,TSLA,2026-07-23,return_outlier,idiosyncratic_check; return=-14.52%; z=5.4; S&P500 same day=-1.21%
+445,prices.outliers,KO,2026-07-28,return_outlier,idiosyncratic_check; return=5.00%; z=5.1; S&P500 same day=0.21%
+446,prices.outliers,MSFT,2026-07-30,return_outlier,idiosyncratic_check; return=15.51%; z=10.9; S&P500 same day=1.66%
+447,prices.outliers,AAPL,2026-07-31,return_outlier,idiosyncratic_check; return=-7.35%; z=6.4; S&P500 same day=0.70%
+448,prices.outliers,AMZN,2026-07-31,return_outlier,idiosyncratic_check; return=15.32%; z=8.5; S&P500 same day=0.70%
+449,prices.outliers,WMT,2026-08-20,return_outlier,idiosyncratic_check; return=-9.15%; z=7.4; S&P500 same day=-0.87%
+450,prices.outliers,META,2026-09-21,return_outlier,idiosyncratic_check; return=11.43%; z=6.2; S&P500 same day=1.49%
+451,prices.outliers,JNJ,2026-10-13,return_outlier,idiosyncratic_check; return=-5.73%; z=5.0; S&P500 same day=-0.02%
+452,prices.outliers,GOOGL,2026-10-29,return_outlier,idiosyncratic_check; return=-12.64%; z=7.6; S&P500 same day=-0.30%
+453,prices.outliers,URTH,2026-11-05,return_outlier,market_wide_event; return=-3.96%; z=5.4; S&P500 same day=-4.36%
+454,prices.outliers,^GSPC,2026-11-05,return_outlier,index_extreme_day; return=-4.36%; z=5.8; S&P500 same day=-4.36%
+455,prices.outliers,^NDX,2026-11-05,return_outlier,index_extreme_day; return=-6.36%; z=5.8; S&P500 same day=-4.36%
+456,prices.outliers,NVDA,2026-11-20,return_outlier,market_wide_event; return=-14.01%; z=6.2; S&P500 same day=-3.70%
+457,prices.outliers,^NDX,2026-11-20,return_outlier,index_extreme_day; return=-5.61%; z=5.0; S&P500 same day=-3.70%
+458,prices.outliers,NVDA,2026-11-23,return_outlier,market_wide_event; return=31.48%; z=14.0; S&P500 same day=4.73%
+459,prices.outliers,URTH,2026-11-23,return_outlier,market_wide_event; return=4.17%; z=5.4; S&P500 same day=4.73%
+460,prices.outliers,^GSPC,2026-11-23,return_outlier,index_extreme_day; return=4.73%; z=6.2; S&P500 same day=4.73%
+461,prices.outliers,^NDX,2026-11-23,return_outlier,index_extreme_day; return=6.86%; z=6.0; S&P500 same day=4.73%
+462,financials.missing,NVDA,,missing_capital_expenditure,FY2019: not tagged in 10-K under known concepts; verify in annual report
+463,financials.missing,NVDA,,missing_capital_expenditure,FY2020: not tagged in 10-K under known concepts; verify in annual report
+464,financials.missing,NVDA,,missing_capital_expenditure,FY2021: not tagged in 10-K under known concepts; verify in annual report
+465,financials.missing,GOOGL,,missing_ebitda,FY2019: not tagged in 10-K under known concepts; verify in annual report
+466,financials.missing,GOOGL,,missing_ebitda,FY2020: not tagged in 10-K under known concepts; verify in annual report
+467,financials.missing,META,,missing_total_debt,FY2019: not tagged in 10-K under known concepts; verify in annual report
+468,financials.missing,META,,missing_total_debt,FY2020: not tagged in 10-K under known concepts; verify in annual report
+469,financials.missing,JPM,,missing_operating_income,FY2019: structural (financial institution reporting format)
+470,financials.missing,JPM,,missing_ebitda,FY2019: structural (financial institution reporting format)
+471,financials.missing,JPM,,missing_total_debt,FY2019: structural (financial institution reporting format)
+472,financials.missing,JPM,,missing_capital_expenditure,FY2019: structural (financial institution reporting format)
+473,financials.missing,JPM,,missing_operating_income,FY2020: structural (financial institution reporting format)
+474,financials.missing,JPM,,missing_ebitda,FY2020: structural (financial institution reporting format)
+475,financials.missing,JPM,,missing_total_debt,FY2020: structural (financial institution reporting format)
+476,financials.missing,JPM,,missing_capital_expenditure,FY2020: structural (financial institution reporting format)
+477,financials.missing,JPM,,missing_operating_income,FY2021: structural (financial institution reporting format)
+478,financials.missing,JPM,,missing_ebitda,FY2021: structural (financial institution reporting format)
+479,financials.missing,JPM,,missing_total_debt,FY2021: structural (financial institution reporting format)
+480,financials.missing,JPM,,missing_capital_expenditure,FY2021: structural (financial institution reporting format)
+481,financials.missing,JPM,,missing_operating_income,FY2022: structural (financial institution reporting format)
+482,financials.missing,JPM,,missing_ebitda,FY2022: structural (financial institution reporting format)
+483,financials.missing,JPM,,missing_total_debt,FY2022: structural (financial institution reporting format)
+484,financials.missing,JPM,,missing_capital_expenditure,FY2022: structural (financial institution reporting format)
+485,financials.missing,JPM,,missing_operating_income,FY2023: structural (financial institution reporting format)
+486,financials.missing,JPM,,missing_ebitda,FY2023: structural (financial institution reporting format)
+487,financials.missing,JPM,,missing_total_debt,FY2023: structural (financial institution reporting format)
+488,financials.missing,JPM,,missing_capital_expenditure,FY2023: structural (financial institution reporting format)
+489,financials.missing,JPM,,missing_operating_income,FY2024: structural (financial institution reporting format)
+490,financials.missing,JPM,,missing_ebitda,FY2024: structural (financial institution reporting format)
+491,financials.missing,JPM,,missing_total_debt,FY2024: structural (financial institution reporting format)
+492,financials.missing,JPM,,missing_capital_expenditure,FY2024: structural (financial institution reporting format)
+493,financials.missing,JPM,,missing_operating_income,FY2025: structural (financial institution reporting format)
+494,financials.missing,JPM,,missing_ebitda,FY2025: structural (financial institution reporting format)
+495,financials.missing,JPM,,missing_total_debt,FY2025: structural (financial institution reporting format)
+496,financials.missing,JPM,,missing_capital_expenditure,FY2025: structural (financial institution reporting format)
+497,financials.missing,GS,,missing_operating_income,FY2019: structural (financial institution reporting format)
+498,financials.missing,GS,,missing_ebitda,FY2019: structural (financial institution reporting format)
+499,financials.missing,GS,,missing_total_debt,FY2019: structural (financial institution reporting format)
+500,financials.missing,GS,,missing_operating_income,FY2020: structural (financial institution reporting format)
+501,financials.missing,GS,,missing_ebitda,FY2020: structural (financial institution reporting format)
+502,financials.missing,GS,,missing_total_debt,FY2020: structural (financial institution reporting format)
+503,financials.missing,GS,,missing_operating_income,FY2021: structural (financial institution reporting format)
+504,financials.missing,GS,,missing_ebitda,FY2021: structural (financial institution reporting format)
+505,financials.missing,GS,,missing_total_debt,FY2021: structural (financial institution reporting format)
+506,financials.missing,GS,,missing_operating_income,FY2022: structural (financial institution reporting format)
+507,financials.missing,GS,,missing_ebitda,FY2022: structural (financial institution reporting format)
+508,financials.missing,GS,,missing_total_debt,FY2022: structural (financial institution reporting format)
+509,financials.missing,GS,,missing_operating_income,FY2023: structural (financial institution reporting format)
+510,financials.missing,GS,,missing_ebitda,FY2023: structural (financial institution reporting format)
+511,financials.missing,GS,,missing_total_debt,FY2023: structural (financial institution reporting format)
+512,financials.missing,GS,,missing_operating_income,FY2024: structural (financial institution reporting format)
+513,financials.missing,GS,,missing_ebitda,FY2024: structural (financial institution reporting format)
+514,financials.missing,GS,,missing_total_debt,FY2024: structural (financial institution reporting format)
+515,financials.missing,GS,,missing_operating_income,FY2025: structural (financial institution reporting format)
+516,financials.missing,GS,,missing_ebitda,FY2025: structural (financial institution reporting format)
+517,financials.missing,GS,,missing_total_debt,FY2025: structural (financial institution reporting format)
+518,financials.missing,BLK,,missing_total_assets,FY2022: not tagged in 10-K under known concepts; verify in annual report
+519,financials.missing,BLK,,missing_total_liabilities,FY2022: not tagged in 10-K under known concepts; verify in annual report
+520,financials.missing,BLK,,missing_total_debt,FY2022: structural (financial institution reporting format)
+521,financials.missing,MS,,missing_operating_income,FY2019: structural (financial institution reporting format)
+522,financials.missing,MS,,missing_ebitda,FY2019: structural (financial institution reporting format)
+523,financials.missing,MS,,missing_capital_expenditure,FY2019: structural (financial institution reporting format)
+524,financials.missing,MS,,missing_operating_income,FY2020: structural (financial institution reporting format)
+525,financials.missing,MS,,missing_ebitda,FY2020: structural (financial institution reporting format)
+526,financials.missing,MS,,missing_capital_expenditure,FY2020: structural (financial institution reporting format)
+527,financials.missing,MS,,missing_operating_income,FY2021: structural (financial institution reporting format)
+528,financials.missing,MS,,missing_ebitda,FY2021: structural (financial institution reporting format)
+529,financials.missing,MS,,missing_capital_expenditure,FY2021: structural (financial institution reporting format)
+530,financials.missing,MS,,missing_operating_income,FY2022: structural (financial institution reporting format)
+531,financials.missing,MS,,missing_ebitda,FY2022: structural (financial institution reporting format)
+532,financials.missing,MS,,missing_capital_expenditure,FY2022: structural (financial institution reporting format)
+533,financials.missing,MS,,missing_operating_income,FY2023: structural (financial institution reporting format)
+534,financials.missing,MS,,missing_ebitda,FY2023: structural (financial institution reporting format)
+535,financials.missing,MS,,missing_capital_expenditure,FY2023: structural (financial institution reporting format)
+536,financials.missing,MS,,missing_operating_income,FY2024: structural (financial institution reporting format)
+537,financials.missing,MS,,missing_ebitda,FY2024: structural (financial institution reporting format)
+538,financials.missing,MS,,missing_capital_expenditure,FY2024: structural (financial institution reporting format)
+539,financials.missing,MS,,missing_operating_income,FY2025: structural (financial institution reporting format)
+540,financials.missing,MS,,missing_ebitda,FY2025: structural (financial institution reporting format)
+541,financials.missing,MS,,missing_capital_expenditure,FY2025: structural (financial institution reporting format)
+542,financials.missing,LLY,,missing_operating_income,FY2019: not tagged in 10-K under known concepts; verify in annual report
+543,financials.missing,LLY,,missing_ebitda,FY2019: not tagged in 10-K under known concepts; verify in annual report
+544,financials.missing,LLY,,missing_capital_expenditure,FY2019: not tagged in 10-K under known concepts; verify in annual report
+545,financials.missing,LLY,,missing_operating_income,FY2020: not tagged in 10-K under known concepts; verify in annual report
+546,financials.missing,LLY,,missing_ebitda,FY2020: not tagged in 10-K under known concepts; verify in annual report
+547,financials.missing,LLY,,missing_capital_expenditure,FY2020: not tagged in 10-K under known concepts; verify in annual report
+548,financials.missing,LLY,,missing_operating_income,FY2021: not tagged in 10-K under known concepts; verify in annual report
+549,financials.missing,LLY,,missing_ebitda,FY2021: not tagged in 10-K under known concepts; verify in annual report
+550,financials.missing,LLY,,missing_capital_expenditure,FY2021: not tagged in 10-K under known concepts; verify in annual report
+551,financials.missing,LLY,,missing_operating_income,FY2022: not tagged in 10-K under known concepts; verify in annual report
+552,financials.missing,LLY,,missing_ebitda,FY2022: not tagged in 10-K under known concepts; verify in annual report
+553,financials.missing,LLY,,missing_capital_expenditure,FY2022: not tagged in 10-K under known concepts; verify in annual report
+554,financials.missing,LLY,,missing_operating_income,FY2023: not tagged in 10-K under known concepts; verify in annual report
+555,financials.missing,LLY,,missing_ebitda,FY2023: not tagged in 10-K under known concepts; verify in annual report
+556,financials.missing,LLY,,missing_capital_expenditure,FY2023: not tagged in 10-K under known concepts; verify in annual report
+557,financials.missing,LLY,,missing_operating_income,FY2024: not tagged in 10-K under known concepts; verify in annual report
+558,financials.missing,LLY,,missing_ebitda,FY2024: not tagged in 10-K under known concepts; verify in annual report
+559,financials.missing,LLY,,missing_capital_expenditure,FY2024: not tagged in 10-K under known concepts; verify in annual report
+560,financials.missing,LLY,,missing_operating_income,FY2025: not tagged in 10-K under known concepts; verify in annual report
+561,financials.missing,LLY,,missing_ebitda,FY2025: not tagged in 10-K under known concepts; verify in annual report
+562,financials.missing,LLY,,missing_capital_expenditure,FY2025: not tagged in 10-K under known concepts; verify in annual report
+563,financials.missing,JNJ,,missing_operating_income,FY2019: not tagged in 10-K under known concepts; verify in annual report
+564,financials.missing,JNJ,,missing_ebitda,FY2019: not tagged in 10-K under known concepts; verify in annual report
+565,financials.missing,JNJ,,missing_operating_income,FY2021: not tagged in 10-K under known concepts; verify in annual report
+566,financials.missing,JNJ,,missing_ebitda,FY2021: not tagged in 10-K under known concepts; verify in annual report
+567,financials.missing,JNJ,,missing_operating_income,FY2022: not tagged in 10-K under known concepts; verify in annual report
+568,financials.missing,JNJ,,missing_ebitda,FY2022: not tagged in 10-K under known concepts; verify in annual report
+569,financials.missing,JNJ,,missing_operating_income,FY2023: not tagged in 10-K under known concepts; verify in annual report
+570,financials.missing,JNJ,,missing_ebitda,FY2023: not tagged in 10-K under known concepts; verify in annual report
+571,financials.missing,JNJ,,missing_operating_income,FY2023: not tagged in 10-K under known concepts; verify in annual report
+572,financials.missing,JNJ,,missing_ebitda,FY2023: not tagged in 10-K under known concepts; verify in annual report
+573,financials.missing,JNJ,,missing_operating_income,FY2024: not tagged in 10-K under known concepts; verify in annual report
+574,financials.missing,JNJ,,missing_ebitda,FY2024: not tagged in 10-K under known concepts; verify in annual report
+575,financials.missing,JNJ,,missing_operating_income,FY2025: not tagged in 10-K under known concepts; verify in annual report
+576,financials.missing,JNJ,,missing_ebitda,FY2025: not tagged in 10-K under known concepts; verify in annual report
+577,financials.consistency,BLK,,assets_minus_liabilities_minus_equity,FY2023.0 gap=1.41%
+578,financials.consistency,BLK,,assets_minus_liabilities_minus_equity,FY2024.0 gap=1.22%
+579,financials.consistency,BLK,,assets_minus_liabilities_minus_equity,FY2025.0 gap=3.19%
+580,financials.consistency,TSLA,,assets_minus_liabilities_minus_equity,FY2019.0 gap=1.87%
+581,financials.consistency,TSLA,,assets_minus_liabilities_minus_equity,FY2020.0 gap=1.26%
+582,financials.consistency,BLK,,revenue_tag_changes,Revenues -> RevenueFromContractWithCustomerExcludingAssessedTax
+583,financials.consistency,GOOGL,,revenue_tag_changes,Revenues -> RevenueFromContractWithCustomerExcludingAssessedTax
+584,financials.consistency,NVDA,,revenue_tag_changes,RevenueFromContractWithCustomerExcludingAssessedTax -> Revenues
+585,financials.consistency,V,,revenue_tag_changes,Revenues -> RevenueFromContractWithCustomerExcludingAssessedTax
